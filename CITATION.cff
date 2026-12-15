@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use VelPCA, please cite the paper below."
+title: "VelPCA"
+type: software
+version: "1.0.0"
+license: MIT
+authors:
+  - family-names: Singh
+    given-names: Harsh
+    affiliation: "Independent Researcher, Dehradun, India"
+    email: astrophysicist1804@gmail.com
+preferred-citation:
+  type: unpublished
+  title: "VelPCA: a new method for stellar-stream detection using spatial PCA and local velocity coherence"
+  authors:
+    - family-names: Singh
+      given-names: Harsh
+  notes: "Manuscript"
+  year: 2026

@@ -1,0 +1,20 @@
+{
+  "position_cell_kpc": 1.0,
+  "velocity_cell_kms": 10.0,
+  "patch_radii_kpc": [8.0, 16.0, 28.0],
+  "maximum_neighbour_cells": 2048,
+  "minimum_coherent_cells": 8,
+  "minimum_coherent_particles": 24,
+  "maximum_velocity_difference_kms": 90.0,
+  "minimum_velocity_cosine": 0.5,
+  "minimum_axis_ratio": 1.55,
+  "minimum_rms_span_kpc": 8.0,
+  "minimum_tube_contrast": 2.0,
+  "tube_inner_radius_fraction": 0.35,
+  "tube_outer_radius_fraction": 0.70,
+  "tube_half_length_fraction": 0.70,
+  "maximum_perpendicular_sigma": 2.5,
+  "minimum_width_kpc": 0.25,
+  "batch_size": 128,
+  "workers": 6
+}

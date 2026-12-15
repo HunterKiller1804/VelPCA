@@ -1,0 +1,41 @@
+{
+  "settings": {
+    "cell_kpc": 0.75,
+    "scales": [
+      64,
+      256,
+      1024,
+      4096,
+      8192
+    ],
+    "maximum_local_radius_kpc": 35.0,
+    "local_velocity_difference_kms": 90.0,
+    "local_velocity_cosine": 0.5,
+    "minimum_local_support": 24,
+    "minimum_axis_offset_widths": 1.5,
+    "minimum_distinct_scale_support_growth": 1.25,
+    "confirming_adjacent_scales": 2,
+    "minimum_region_cells": 20,
+    "minimum_region_particles": 100,
+    "minimum_cell_graph_length_kpc": 15.0,
+    "minimum_particle_graph_length_kpc": 15.0,
+    "growth_radius_kpc": 3.0,
+    "growth_seed_neighbours": 3,
+    "growth_velocity_difference_kms": 60.0,
+    "growth_is_single_step": true,
+    "locked_selection_preserved": true,
+    "graph": {
+      "neighbours": 16,
+      "link": 5.0,
+      "dv": 70.0,
+      "cosine": 0.8
+    },
+    "geometry": {
+      "axis": 1.6,
+      "f1": 0.6,
+      "residual": 60.0,
+      "span": 8.0
+    },
+    "one_step_fill": true
+  }
+}

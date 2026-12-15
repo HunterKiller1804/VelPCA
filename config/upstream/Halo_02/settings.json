@@ -1,0 +1,59 @@
+{
+  "velocity": {
+    "neighbour_scales": [
+      32,
+      96,
+      256
+    ],
+    "max_patch_radius_kpc": 35.0,
+    "initial_velocity_window_kms": 100.0,
+    "robust_iterations": 3,
+    "ridge": 0.005,
+    "noise_floor_kms": 3.0,
+    "max_sigma_kms": 25.0,
+    "seed_max_sigma_kms": 18.0,
+    "member_sigma": 3.0,
+    "minimum_training_effective": 9.0,
+    "minimum_validation_count": 6,
+    "minimum_validation_fraction": 0.3,
+    "seed_validation_fraction": 0.45,
+    "seed_minimum_scales": 2,
+    "max_validation_to_training_ratio": 1.8,
+    "graph_query_neighbours": 48,
+    "graph_keep_neighbours": 12,
+    "max_graph_link_kpc": 12.0,
+    "graph_sigma": 3.0,
+    "max_growth_hops": 12,
+    "minimum_support_degree": 2,
+    "extension_minimum_anchors": 3,
+    "standalone_minimum_particles": 30,
+    "standalone_minimum_seeds": 3,
+    "standalone_minimum_extent_kpc": 8.0,
+    "standalone_minimum_axis_ratio": 1.35,
+    "standalone_minimum_local_axis_ratio": 1.5
+  },
+  "cleanup": {
+    "spatial_neighbours": 128,
+    "max_pole_angle_deg": 18.0,
+    "max_velocity_angle_deg": 45.0,
+    "max_velocity_difference_kms": 80.0,
+    "minimum_compatible_neighbours": 12,
+    "core_min_radius_kpc": 2.0,
+    "core_max_tangent_alignment": 0.75,
+    "core_max_velocity_coherence": 0.998,
+    "core_support_neighbours": 8,
+    "core_support_radius_kpc": 4.0,
+    "expansion_radius_kpc": 4.0,
+    "expansion_min_local_radius_kpc": 1.5,
+    "expansion_max_tangent_alignment": 0.9,
+    "expansion_max_velocity_coherence": 0.9995,
+    "region_link_kpc": 4.0,
+    "region_min_particles": 100,
+    "region_max_axis_ratio": 3.0
+  },
+  "execution": {
+    "workers": 6,
+    "batch_size": 1200,
+    "cleanup_batch_size": 3000
+  }
+}

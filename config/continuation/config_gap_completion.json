@@ -1,0 +1,22 @@
+{
+  "patch_neighbours": 2048,
+  "patch_radius_kpc": 36.0,
+  "maximum_width_kpc": 12.0,
+  "minimum_length_width_ratio": 2.5,
+  "maximum_velocity_cv_kms": 35.0,
+  "width_floor_kpc": 0.4,
+  "width_factor": 1.05,
+  "velocity_floor_kms": 10.0,
+  "velocity_factor": 1.15,
+  "maximum_velocity_error_kms": 40.0,
+  "minimum_velocity_tangent_cosine": 0.65,
+  "endpoint_extrapolation_kpc": 0.0,
+  "query_models": 12,
+  "anchor_screen": true,
+  "minimum_anchor_particles": 200,
+  "gap_only": true,
+  "gap_bin_kpc": 1.0,
+  "minimum_gap_kpc": 2.0,
+  "maximum_gap_kpc": 25.0,
+  "workers": 6
+}

@@ -1,0 +1,16 @@
+{
+  "shell_rows": {
+    "02": 825711,
+    "05": 411755,
+    "07": 769096,
+    "08": 766271,
+    "09": 338588,
+    "10": 965450,
+    "12": 719061,
+    "14": 1132131,
+    "15": 904041,
+    "17": 748056,
+    "20": 838728
+  },
+  "purpose": "RAM admission only; numerical selection never uses these cached counts"
+}
