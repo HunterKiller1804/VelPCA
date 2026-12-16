@@ -1,3 +1,5 @@
+# Internal module. The standalone command requires archived research inputs.
+# Use run.py for the supported detection workflow.
 """Render rotating MP4s for every final-catalogue candidate, plus large-group overviews.
 
 Outputs live in Halo_XX/rotating_3d, beside (not inside) Halo_XX/plots.

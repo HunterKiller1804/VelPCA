@@ -1,18 +1,16 @@
 #!/usr/bin/env python3
-#this is for halo 02
 """
 halo_pca.py
 
 Local PCA labelling for x,y,z stellar-halo point clouds.
 
-This experimental variant includes:
+The spatial PCA stage in Sections 3.1 and 3.2 uses:
 
 1. Multiscale PCA classification
-2. Radial adaptive gap12/ratio12 thresholds
-3. Adaptive multiscale combine
-4. Dense-stream hardening using only f1 >= 0.78
-5. Stream-component graph with compact veto only
-6. Compact-component veto
+2. Radius-dependent gap12 and ratio12 thresholds
+3. A rule to combine the two scales
+4. Dense-stream hardening using f1 >= 0.78 in the published recipe
+5. A compact-component veto on the stream-candidate graph
 
 The compact-component veto is added to remove compact blob-like stream-labelled
 components without globally punishing real outer stellar streams.

@@ -9,6 +9,10 @@ means and within-cell spatial covariance are retained. Cells are numerical
 quadrature, not discovered streams. No progenitor, abundance, halo number,
 external stream catalogue or hand-drawn boundary enters this algorithm.
 
+For the local track check, the surrounding annulus and central cylinder have
+the same length. The annular count is divided by the annulus-to-centre volume
+ratio. The contrast is (central count + 1) / (rescaled annular count + 1).
+
 The thresholds are explicit exploratory choices, NOT calibrated probabilities.
 """
 from __future__ import annotations
@@ -175,6 +179,7 @@ def evaluate_patches(cells, centers, c, checkpoint=None, log=print):
             n_inner = np.sum(count[idx] * central, axis=1)
             n_outer = np.sum(count[idx] * surround, axis=1)
             volume_ratio = (c["tube_outer_radius_fraction"]**2 - c["tube_inner_radius_fraction"]**2) / c["tube_inner_radius_fraction"]**2
+            # Rescale the annular count to the central volume before adding one to both counts.
             contrast = (n_inner + 1.0) / (n_outer / volume_ratio + 1.0)
             n_cells = valid.sum(axis=1)
             ok = ((n_cells >= c["minimum_coherent_cells"])

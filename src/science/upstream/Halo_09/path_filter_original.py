@@ -1,3 +1,5 @@
+# Internal module. The standalone command requires archived research files.
+# Use run.py for the supported detection workflow.
 """Blind curved-path shape screening on a graph of occupied spatial cells.
 
 Uses only positions and velocities. Components and progenitors are diagnostics.

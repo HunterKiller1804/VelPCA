@@ -68,15 +68,16 @@ Useful options:
 | Option | What it does |
 |---|---|
 | `--plan` | print what would run, then stop |
-| `--check-only` | check inputs and code, then stop |
-| `--resume` | continue an interrupted run with the same code and inputs |
+| `--check-only` | check the input files, source-file presence and progenitor and chemistry matches, then stop |
+| `--resume` | continue an interrupted run with the same code, inputs and execution settings |
 | `--workers N` | total number of CPU threads to use |
 | `--halo-jobs N` | how many halos may run at the same time |
-| `--detection-only` | stop after the selection, without plots and chemistry tables |
+| `--detection-only` | save the selection masks and diagnostics and skip the final catalogue, chemistry exports and plots |
 | `--movies` | also render rotating 3D movies (needs `imageio-ffmpeg`) |
 
 On a 6-core laptop CPU (Ryzen 5 8540U, 12 threads, 16 GB RAM) Halo 02 takes
-about 13 minutes, and the eleven halos take about 1 h 45 min of run time in total.
+about 13 minutes. The eleven recorded per-halo run times add up to about
+1 h 45 min. The elapsed time for `--all` depends on how many halos run at once.
 
 ## Output
 
@@ -85,12 +86,15 @@ Results go to `results/run_001/Halo_XX/`:
 - `catalogues/PCA_PLUS_VELOCITY_final_catalogue.csv.gz`: the selected tracers,
   one row per tracer, with a `candidate_id` that labels each connected structure
 - `component_summary.csv`: one row per structure
-- `components/`: plots for each structure with at least 200 tracers (change
-  with `--min-component-particles`)
+- `components/`: chemistry tables and plots for every component. The 3D plots and
+  optional movies use a minimum of 200 tracers (set with
+  `--min-component-particles`).
 - `HaloXX_PCA_velocity_spatial.png` and `HaloXX_full_shell_spatial.png`: whole-halo views
 - `chemistry/`: [Fe/H] and [α/Fe] tables and figures for the selection
 - `stages/`: the selection after each stage of the method
-- `decision_flags/`: compressed records of which tracers each rule tested and what it decided
+- `decision_flags/`: compressed decision records for velocity fitting, the track
+  check, phase-space cleanup, recovery, continuation and the local cross-section
+  check
 - `completion.json` and `recipe.json`: hashes of the inputs, the code and the
   main outputs, so a finished result can be traced back to the exact code and
   inputs that produced it
@@ -117,12 +121,30 @@ The order of the steps is set in `src/pipeline.py` and
 the twelfth-neighbour distance used in the isolation check (Table 2 of the
 paper). The settings are in `config/upstream/Halo_XX/` and
 `config/continuation/`. The science code in each `src/science/upstream/Halo_XX/`
-folder is the same for all eleven halos (`Halo_02` also has one extra check
-script and one extra comment line); only the files in `config/upstream/Halo_XX/`
-differ.
+folder is the same for all eleven halos. `Halo_02` also includes one extra
+verification script.
 
-Some file names keep the labels they had during development (for example
-`v21`, `g5`, `original`). They are only names.
+The `knn84` suffix in some intermediate filenames is a historical name.
+The run uses the `--percentile` value in
+`config/upstream/Halo_XX/original_steps.json`. The values match Table 2:
+
+| Halo | 02 | 05 | 07 | 08 | 09 | 10 | 12 | 14 | 15 | 17 | 20 |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| Percentile | 80 | 62 | 70 | 76 | 86 | 80 | 88 | 62 | 76 | 70 | 72 |
+
+Development labels still used in filenames, logs and output fields:
+
+- **V2** is the spatial selection plus additions from the velocity-support
+  step (Section 3.3).
+- **V21** is V2 after the local track check. The label also appears on
+  the subsequent phase-space cleanup outputs (Section 3.3).
+- **G5** is the protected set $S_0$, formed by the path selection and
+  recovery (Section 3.4).
+- **V10** is the final VelPCA selection after supported continuation
+  (Section 3.5).
+
+Use `run.py` for detection. The internal science scripts keep older standalone
+commands that expect research inputs or a staged layout outside the public recipe.
 
 ## Tests
 
@@ -130,7 +152,9 @@ Some file names keep the labels they had during development (for example
 .venv/bin/python -m unittest discover -s tests
 ```
 
-Tests that need the input data are skipped until the data is in `data/halos/`.
+Tests that use the release inputs are skipped if those inputs are missing.
+The 12-worker Halo 07 journal test is always skipped in this release because
+it uses a development working copy.
 
 ## How the code was written
 
@@ -140,8 +164,8 @@ tested the code and checked its outputs. See Section 3.6 of the paper.
 
 ## Citation
 
-If you use VelPCA, please cite the paper above. Citation details are in
-[`CITATION.cff`](CITATION.cff).
+If you use VelPCA, please cite the software version you used. The manuscript
+details are in [`CITATION.cff`](CITATION.cff).
 
 ## Contact
 

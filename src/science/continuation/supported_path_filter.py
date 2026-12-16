@@ -1,3 +1,5 @@
+# Internal module. The standalone command requires archived research inputs.
+# Use run.py for the supported detection workflow.
 """Keep supported extended additions; protect original selection and verified gap fill.
 
 The graph/spine geometry comes from the local snapshot with the requested

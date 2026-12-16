@@ -1,3 +1,5 @@
+# Internal module. The standalone command requires archived research inputs.
+# Use run.py for the supported detection workflow.
 """Seeded, cross-validated local curve continuation of the original PCA+velocity result.
 
 Only XYZ, VXYZ and the original selection are used. PyMGC3 and progenitor or

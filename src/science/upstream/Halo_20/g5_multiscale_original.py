@@ -1,3 +1,5 @@
+# Internal module. The standalone command requires archived research files.
+# Use run.py for the supported detection workflow.
 """Twelve identical downstream rules on two halos, isolated from research originals."""
 from pathlib import Path
 import os

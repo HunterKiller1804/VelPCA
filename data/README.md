@@ -4,9 +4,8 @@ VelPCA reads four files per halo from `data/halos/Halo_XX/`
 (XX = 02, 05, 07, 08, 09, 10, 12, 14, 15, 17, 20). They are not stored in
 this repository because they are large (about 3.6 GB for all eleven halos).
 
-**Download:** not online yet. The prepared input files used in the paper will
-be archived on Zenodo together with the output catalogues, and the link will be
-added here.
+**Prepared inputs:** not online yet. The [Zenodo catalogue release](https://doi.org/10.5281/zenodo.25245920)
+contains the output catalogues. The links below point to the original models.
 
 **Original source:** the eleven Bullock & Johnston (2005) stellar-halo models,
 as distributed with the Galaxia data release (Sharma et al. 2011,

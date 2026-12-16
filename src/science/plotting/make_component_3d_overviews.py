@@ -1,3 +1,5 @@
+# Internal module. The standalone command requires archived research inputs.
+# Use run.py for the supported detection workflow.
 """Create 3D top-component galleries and color-coded final spatial plots.
 
 This is a plotting-only companion to split_final_candidate_structures.py.

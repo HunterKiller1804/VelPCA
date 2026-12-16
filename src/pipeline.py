@@ -427,7 +427,11 @@ def main():
         from execution.frame_cache import install
         install(ROOT/'results')
     if a.plan:
-        print('CSV -> original spatial PCA -> isolation/islands -> V2 -> V21 guard -> cleanup -> path/G5 -> V10 -> fresh catalogue/spatial/chemistry outputs')
+        print('Input CSVs -> spatial PCA -> isolation and island checks -> velocity support -> '
+              'local track check -> phase-space cleanup -> path selection and recovery -> '
+              'supported continuation -> final VelPCA selection.\n'
+              'The default run also exports the catalogue, spatial plots and chemistry. '
+              'With --detection-only, it saves selection masks and diagnostics and skips those exports.')
         print('Halos:', ', '.join(halos), '\nOutput:', a.output_root)
         print('Every selection stage is rebuilt from CSV. No saved selection inputs are required.')
         print(f'CPU budget: {min(a.workers,cpu_count())}/{cpu_count()}; up to {a.halo_jobs} halos with RAM admission. Parallel mode: {not a.serial}')

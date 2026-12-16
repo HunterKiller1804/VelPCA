@@ -1,7 +1,9 @@
+# Internal module. The standalone command expects archived comparison inputs.
+# Use run.py for the supported detection workflow.
 """Export algorithmic components of the *final plotted* stellar-halo catalogues.
 
-This is downstream bookkeeping, not a rerun of either selection method. It
-never writes into PCA_on_Stellar_Halo_3 or PCA_on_Stellar_Halo_5.
+This prepares component exports from existing catalogues and writes them to a
+separate output folder.
 """
 
 from __future__ import annotations

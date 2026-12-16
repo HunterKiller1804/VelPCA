@@ -1,3 +1,5 @@
+# Internal module. The standalone command expects a prepared stage folder.
+# Use run.py for the supported detection workflow.
 """Run one manually prepared Halo_XX folder. Does not touch other halo folders."""
 from __future__ import annotations
 

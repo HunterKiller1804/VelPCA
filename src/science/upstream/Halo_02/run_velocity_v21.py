@@ -1,6 +1,9 @@
-"""Experimental local-track gate for v2 additions, then unchanged V3 cleanup.
+# Internal module. The standalone command expects a prepared stage folder.
+# Use run.py for the supported detection workflow.
+"""Apply the local track check to V2 additions, then run phase-space cleanup.
 
-All outputs use V21 names. Existing PCA/v2 catalogues and code are not changed.
+The track check and cleanup use V21 filenames. The full standalone command
+can also generate the earlier PCA and V2 outputs if they are missing.
 Run this file inside a prepared Halo_XX folder. Repeat after interruption to
 resume completed batches. --restart resets only this revision's cached stages.
 """

@@ -1,3 +1,5 @@
+# Internal module. The standalone command requires archived research inputs.
+# Use run.py for the supported detection workflow.
 """Require additions to follow the cross-section and velocity of nearby originals."""
 from pathlib import Path
 import os

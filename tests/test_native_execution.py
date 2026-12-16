@@ -1,4 +1,4 @@
-"""Synthetic publication, telemetry and launcher checks, without halo selection."""
+"""Test publication and telemetry with synthetic inputs."""
 from pathlib import Path
 import importlib.util
 import json
