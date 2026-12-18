@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "If you use VelPCA, please cite the software version you used."
+message: "If you use VelPCA, please cite the paper (arXiv:2612.28555) and the software version you used."
 title: "VelPCA"
 type: software
 version: "1.0.1"
