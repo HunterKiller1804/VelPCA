@@ -10,10 +10,11 @@ authors:
     affiliation: "Independent Researcher, Dehradun, India"
     email: astrophysicist1804@gmail.com
 references:
-  - type: unpublished
+  - type: article
     title: "VelPCA: a new method for stellar-stream detection using spatial PCA and local velocity coherence"
     authors:
       - family-names: Singh
         given-names: Harsh
-    notes: "Manuscript"
     year: 2026
+    url: "https://arxiv.org/abs/2612.28555"
+    notes: "arXiv:2612.28555 [astro-ph.GA]"

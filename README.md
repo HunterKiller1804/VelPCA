@@ -13,7 +13,8 @@ VelPCA finds stellar streams in simulated stellar halos. It combines two ideas:
 The method is described in
 
 > H. Singh, *VelPCA: a new method for stellar-stream detection using spatial PCA
-> and local velocity coherence*, manuscript (2026).
+> and local velocity coherence*, arXiv:2612.28555 [astro-ph.GA] (2026),
+> https://arxiv.org/abs/2612.28555
 
 This repository holds the exact code that produced the catalogues in that
 paper for the eleven Bullock–Johnston stellar halos (02, 05, 07, 08, 09, 10,
