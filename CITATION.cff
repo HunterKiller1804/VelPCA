@@ -16,5 +16,6 @@ references:
       - family-names: Singh
         given-names: Harsh
     year: 2026
+    doi: "10.48550/arXiv.2612.28555"
     url: "https://arxiv.org/abs/2612.28555"
     notes: "arXiv:2612.28555 [astro-ph.GA]"
